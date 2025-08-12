@@ -22,8 +22,8 @@ import lombok.ToString;
 //@Data
 //@AllArgsConstructor
 
-//Lombok @Data on entities can cause stack overflows / heavy equals/hashCode
-//@Data generates toString, equals, hashCode including associations → may recurse.
+//Lombok @Data on entities can cause stack overflows/ heavy equals/hashCode
+//@Data generates toString, equals, hashCode including associations and this could be the reason for many recursives.
 
 @Data
 @NoArgsConstructor @AllArgsConstructor
